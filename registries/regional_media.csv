@@ -1,0 +1,13 @@
+channel_username,channel_title,region_id,subscribers_approx,type,notes
+belgorodnovoros,Белгород №1,belgorodskaya,180000,media,регион. СМИ
+mash_na_donu,Mash на Дону,rostovskaya,350000,media,регион. СМИ
+e1_news,E1.RU | Екатеринбург,sverdlovskaya,210000,media,регион. СМИ
+66ru,66.ru | Екатеринбург,sverdlovskaya,55000,media,регион. СМИ
+kazanfirst,KazanFirst,tatarstan,42000,media,регион. СМИ
+pobazarim_v,Поговорим в Вологде,vologodskaya,15000,media,регион. СМИ
+newsorsk,Новости Орска,orenburgskaya,60000,media,регион. СМИ
+oren1news,Оренбург.Медиа,orenburgskaya,95000,media,регион. СМИ
+samara_online,Самарское Обозрение,samarskaya,38000,media,регион. СМИ
+mkru24,МК-Красноярск,krasnoyarskiy,45000,media,регион. СМИ
+ksonline,Коммерсантъ-Красноярск,krasnoyarskiy,28000,media,регион. СМИ
+# Формат, 5 000+ подписчиков; полный реестр ~ 14 400 каналов доступен по запросу (см. README).

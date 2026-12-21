@@ -1,0 +1,12 @@
+channel_username,channel_title,region_id,level,organ,subscribers_approx,notes
+mchs_official,МЧС России,federal,federal,МЧС,850000,федеральный орган
+mvd_official,МВД России,federal,federal,МВД,520000,федеральный орган
+sledcom_press,Следственный комитет,federal,federal,СК,790000,федеральный орган
+genprocrf,Генпрокуратура,federal,federal,Прокуратура,120000,федеральный орган
+mkru_gubernator,Александр Беглов (губернатор СПб),spb,regional,governor,42000,губернатор
+RamzanKadyrov_95,Рамзан Кадыров,chechnya,regional,governor,3300000,глава региона
+gladkov_vv,Вячеслав Гладков,belgorodskaya,regional,governor,850000,губернатор
+pasler_denis,Денис Паслер,orenburgskaya,regional,governor,180000,губернатор
+mchs_61,ГУ МЧС по Ростовской обл.,rostovskaya,regional,МЧС,38000,регион. орган
+mchs_66,ГУ МЧС по Свердловской обл.,sverdlovskaya,regional,МЧС,45000,регион. орган
+# Полный реестр — 89 регионов × { глава региона, региональное МЧС, прокуратура, СК } доступен по запросу.
